@@ -1,0 +1,16 @@
+[
+    {
+        "id": "1",
+        "date": "2025-09-21",
+        "category": "groceries",
+        "amount": 23.45,
+        "note": "Milk, greens"
+    },
+    {
+        "id": "2",
+        "date": "2025-09-22",
+        "category": "drinks",
+        "amount": 53.43,
+        "note": "Soju, wine, Bulleit"
+    }
+]
