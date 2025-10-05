@@ -12,5 +12,11 @@
         "category": "drinks",
         "amount": 53.43,
         "note": "Soju, wine, Bulleit"
+    },
+    {
+        "date": "2025-09-24",
+        "category": "groceries",
+        "amount": 45.56,
+        "note": "Bell Peppers and meat"
     }
 ]
